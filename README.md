@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e93,50:6c2bd9,100:0d1117&height=230&section=header&text=PIXEL%20BOUND&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=2D%20Pixel-Art%20Adventure%20Platformer&descAlignY=63&descSize=18" width="100%" />
 
 <!-- Animated Retro Arcade Typing Text -->
-<a href="https://github.com/AdityaRaj-io-dev/Pixel-Bound">
+<a href="https://github.com/AdityaRaj-io-dev/Pixel-Bounce">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2400&pause=900&color=FF4B8B&center=true&vCenter=true&width=720&lines=INSERT+COIN...+%F0%9F%95%B9%EF%B8%8F;Jump.+Double-Jump.+Don't+Fall!;Built+with+Godot+4+%26+GDScript;Dodge+Moving+Platforms+%26+Clear+the+Gaps!" alt="Typing Animation" />
 </a>
 
@@ -36,7 +36,7 @@
 <br>
 
 <!-- Primary CTA Button -->
-<a href="https://github.com/AdityaRaj-io-dev/Pixel-Bound/releases">
+<a href="https://github.com/AdityaRaj-io-dev/Pixel-Bounce/releases">
   <img src="https://img.shields.io/badge/⬇️_PLAY_NOW_(FREE_WINDOWS_BUILD)-2ea44f?style=for-the-badge&logo=windows&logoColor=white" height="38" alt="Download Latest Release" />
 </a>
 
@@ -67,9 +67,9 @@ You play as a tiny pink hero trapped in a crisp pixel-art world of red bricks, g
   <table>
     <tr>
       <td align="center">
-        <img src="gameplay.png" alt="Pixel Bound Gameplay" width="800" />
+        <img src="gameplay.png" alt="Pixel Bounce Gameplay" width="800" />
         <br>
-        <sub><i>Pixel Bound running live — 16×16 terrain tiles, moving platforms & mid-air physics</i></sub>
+        <sub><i>Pixel Bounce running live — 16×16 terrain tiles, moving platforms & mid-air physics</i></sub>
       </td>
     </tr>
   </table>
@@ -81,7 +81,7 @@ You play as a tiny pink hero trapped in a crisp pixel-art world of red bricks, g
 
 No Godot installation or coding setup required — just download and jump right in:
 
-1. Head over to the **[Releases Page](https://github.com/AdityaRaj-io-dev/Pixel-Bound/releases)**.
+1. Head over to the **[Releases Page](https://github.com/AdityaRaj-io-dev/Pixel-Bounce/releases)**.
 2. Under **Assets**, download the latest **`.exe`** (or `.zip`) build.
 3. If it's a `.zip`, extract it first, then double-click **`PixelBound.exe`**.
 
@@ -124,7 +124,7 @@ No Godot installation or coding setup required — just download and jump right 
 
 ## ⚙️ Live Game Architecture
 
-Here is how **Pixel Bound** runs under the hood in real time:
+Here is how **Pixel Bounce** runs under the hood in real time:
 
 ```mermaid
 flowchart LR
